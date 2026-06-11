@@ -8,14 +8,22 @@ Usage:
   python notebooks/02_preprocessing_ablation.py
 """
 import gc, logging, os, sys
+import numpy as np
+import pandas as pd
+import tensorflow as tf
+from glob import glob
+from sklearn.metrics import accuracy_score, f1_score
+from sklearn.model_selection import KFold
+from sklearn.preprocessing import LabelEncoder
+from tensorflow.keras import callbacks
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
 from zeolite_pxrd._config import *
-from zeolite_pxrd.data import *
+from zeolite_pxrd.data import (load_raw_sim, load_labeled_exp_raw,
+                               _extract_noise_residuals, _extract_mult_envelopes)
 from zeolite_pxrd.preprocessing import *
 from zeolite_pxrd.simulation import ensure_xy, load_xy, _write_worker
 from zeolite_pxrd.models import build_resolution_cnn
-from zeolite_pxrd.training import evaluate_model_full
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
@@ -56,19 +64,42 @@ results = []
 for name, (out_dir, preproc_exp_fn, preproc_sim_fn) in PIPELINES.items():
     print(f"\n{'='*60}\nPipeline: {name}\n{'='*60}")
 
-    X_sim = load_raw_sim(iza_xy) + load_raw_sim(cod_xy)
-    X_sim = [preproc_sim_fn(p) for p in X_sim]
-    y_sim = [0]*242 + [1]*947  # IZA=0, COD=1 (example; adjust for 4-class)
+    X_sim_a = load_raw_sim(iza_xy)
+    X_sim_b = load_raw_sim(cod_xy)
+    X_sim = np.concatenate([X_sim_a, X_sim_b], axis=0)
+    X_sim = np.array([preproc_sim_fn(p) for p in X_sim], dtype=np.float32)
 
-    X_exp = [preproc_exp_fn(p) for p in X_exp_raw]
+    X_exp = np.array([preproc_exp_fn(p) for p in X_exp_raw], dtype=np.float32)
 
-    X_all = np.array(X_sim + X_exp)
-    y_all = np.array(y_sim + list(range(len(X_exp_raw))))
+    X_all = np.concatenate([X_sim, X_exp], axis=0).reshape(-1, N_GRID, 1)
+    y_all = np.concatenate([
+        np.zeros(len(X_sim), dtype=np.int32),
+        np.ones(len(X_exp), dtype=np.int32),
+    ])
 
-    # Train + eval on fixed CNN
-    res = evaluate_model_full(X_all, y_all, build_resolution_cnn, n_splits=5)
-    res["pipeline"] = name
-    results.append(res)
+    # K-fold CV on fixed CNN
+    kf = KFold(n_splits=5, shuffle=True, random_state=RANDOM_SEED)
+    fold_scores = []
+    for fold, (tr_idx, te_idx) in enumerate(kf.split(X_all, y_all)):
+        tf.keras.backend.clear_session(); gc.collect()
+        model = build_resolution_cnn(2, N_GRID)
+        cb = [callbacks.EarlyStopping(monitor="val_loss", patience=15,
+                                       restore_best_weights=True, min_delta=1e-4)]
+        model.fit(X_all[tr_idx], y_all[tr_idx],
+                  validation_data=(X_all[te_idx], y_all[te_idx]),
+                  epochs=EPOCHS, batch_size=BATCH, callbacks=cb, verbose=0)
+        probs  = model.predict(X_all[te_idx], verbose=0)
+        y_pred = np.argmax(probs, axis=1)
+        fold_scores.append({
+            "fold": fold,
+            "accuracy": accuracy_score(y_all[te_idx], y_pred),
+            "f1": f1_score(y_all[te_idx], y_pred, average="macro", zero_division=0),
+        })
+
+    avg = {k: np.mean([f[k] for f in fold_scores]) for k in ("accuracy", "f1")}
+    print(f"  CV accuracy={avg['accuracy']:.4f}  F1={avg['f1']:.4f}")
+    avg["pipeline"] = name
+    results.append(avg)
     gc.collect()
 
 df = pd.DataFrame(results)

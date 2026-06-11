@@ -15,12 +15,13 @@ import gc, logging, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
 from zeolite_pxrd._config import *
-from zeolite_pxrd.data import *
-from zeolite_pxrd.augmentation import *
+from zeolite_pxrd.data import (load_target_patterns, load_labeled_exp,
+                               _extract_noise_residuals, _extract_mult_envelopes)
 from zeolite_pxrd.simulation import ensure_xy, load_xy, _write_worker
 from zeolite_pxrd.preprocessing import preprocess_exp, smooth_sim
 from zeolite_pxrd.models import *
-from zeolite_pxrd.training import *
+from zeolite_pxrd.training import (build_training_set_for_pipeline,
+                                   run_traditional_models, run_cnn_model)
 from zeolite_pxrd.visualization import *
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
@@ -98,9 +99,9 @@ for cond_name, cfg in ABLATION_CONDITIONS.items():
     gc.collect()
 
     # Traditional ML
-    trad = run_traditional_models(X_tr, y_tr, X_test, y_test, TARGET_FRAMEWORKS)
-    trad["condition"] = cond_name
-    traditional_results.append(trad)
+    trad = run_traditional_models(X_tr, y_tr, X_test, y_test, TARGET_FRAMEWORKS,
+                                  condition_name=cond_name, verbose=True)
+    traditional_results.extend(trad)
 
     gc.collect()
 
@@ -108,9 +109,8 @@ for cond_name, cfg in ABLATION_CONDITIONS.items():
     cnn_res = run_cnn_model(
         "multiscale", X_tr, y_tr, X_test, y_test,
         TARGET_FRAMEWORKS, epochs=EPOCHS, patience=PATIENCE,
-        batch_size=BATCH, class_weight=CLASS_WEIGHT,
+        batch_size=BATCH, class_weight=CLASS_WEIGHT, condition_name=cond_name,
     )
-    cnn_res["condition"] = cond_name
     cnn_results.append(cnn_res)
 
     gc.collect()

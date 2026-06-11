@@ -1,5 +1,6 @@
 """Shared configuration constants for zeolite PXRD pipeline."""
 
+import os
 import numpy as np
 
 TARGET_FRAMEWORKS = ["FAU", "FER", "LTA", "MFI"]
@@ -31,6 +32,14 @@ FINE_TUNE_LR            = 2e-5
 FINE_TUNE_EXP_PER_CLASS = 120
 SIM_REPLAY_PER_CLASS    = 240
 FINE_TUNE_CLASS_WEIGHT  = {0: 1.0, 1: 1.15, 2: 1.10, 3: 1.0}
+
+OVIEDO_WIDTHS    = np.arange(10, 15)
+OVIEDO_NOISE_PCT = 0.01
+OVIEDO_WINDOW    = 50
+
+OUT_DIR = os.getcwd()
+MODEL_DIR = os.getcwd()
+CAM_DIR = os.path.join(os.getcwd(), "cam_plots")
 
 TTH_GRID  = np.arange(TTH_MIN, TTH_MAX + STEP, STEP)
 SIGMA_DEG = FWHM / 2.3548

@@ -2,8 +2,10 @@
 
 import numpy as np
 from scipy.ndimage import uniform_filter1d
-from scipy.signal import savgol_filter
-from ._config import TTH_GRID, TTH_MIN, TTH_MAX, STEP, N_GRID, FWHM, SIGMA_DEG, SG_WINDOW, SG_ORDER, SNIP_ITER
+from scipy.signal import savgol_filter, find_peaks_cwt, find_peaks
+from ._config import (TTH_GRID, TTH_MIN, TTH_MAX, STEP, N_GRID, FWHM, SIGMA_DEG,
+                      SG_WINDOW, SG_ORDER, SNIP_ITER, OVIEDO_WINDOW, OVIEDO_WIDTHS, OVIEDO_NOISE_PCT)
+from .simulation import _load_raw_xy
 
 def _antialias_resample(tth_raw, y_raw, tth_out):
     if len(tth_raw) < 8:

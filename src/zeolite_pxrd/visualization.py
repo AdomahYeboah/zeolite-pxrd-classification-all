@@ -1,13 +1,17 @@
 """visualization module for zeolite PXRD classification."""
 
+import gc, logging, os
+from glob import glob
 import numpy as np
 import matplotlib
 import matplotlib.pyplot as plt
 import seaborn as sns
 import tensorflow as tf
-from ._config import TTH_GRID, TTH_MIN, TTH_MAX, STEP, N_GRID, TARGET_FRAMEWORKS
-from .models import build_multiscale_metric_acnn
-from .preprocessing import preprocess_exp
+from tensorflow.keras import layers
+from ._config import TTH_GRID, TTH_MIN, TTH_MAX, STEP, N_GRID, TARGET_FRAMEWORKS, OUT_DIR, CAM_DIR
+from .preprocessing import preprocess_exp, smooth_sim
+
+log = logging.getLogger(__name__)
 
 def compute_cam(model, x_1d, class_idx=None):
     inp = x_1d[np.newaxis, :, np.newaxis].astype(np.float32)

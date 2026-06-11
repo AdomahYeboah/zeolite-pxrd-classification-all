@@ -1,7 +1,13 @@
 """augmentation module for zeolite PXRD classification."""
 
 import numpy as np
-from ._config import TTH_GRID, TTH_MIN, TTH_MAX, STEP, N_GRID, FWHM, SIGMA_DEG, FRAMEWORK_PHYSICS, RANDOM_SEED
+from scipy.signal import savgol_filter, find_peaks
+from ._config import (TTH_GRID, TTH_MIN, TTH_MAX, STEP, N_GRID, FWHM, SIGMA_DEG,
+                      FRAMEWORK_PHYSICS, RANDOM_SEED, NOISE_SCALE, SHIFT_MAX,
+                      TARGET_FRAMEWORKS, N_AUG_SIM_BY_FW, N_AUG_EXP_BY_FW)
+from .preprocessing import smooth_sim
+from .data import _sample_noise, _mult_envs as mult_envs
+from .simulation import _pseudo_voigt_kernel
 
 def _add_gaussian_hump(y, params, high_limit=TTH_MAX-2):
     c = np.clip(np.random.normal(params["center_mean"], params["center_std"]),
