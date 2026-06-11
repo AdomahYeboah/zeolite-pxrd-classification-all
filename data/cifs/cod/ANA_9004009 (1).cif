@@ -1,0 +1,184 @@
+#------------------------------------------------------------------------------
+#$Date: 2023-07-06 21:05:47 +0300 (Thu, 06 Jul 2023) $
+#$Revision: 285044 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/9/00/40/9004009.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/. The original data for this entry
+# were provided the American Mineralogist Crystal Structure Database,
+# http://rruff.geo.arizona.edu/AMS/amcsd.php
+#
+# The file may be used within the scientific community so long as
+# proper attribution is given to the journal article from which the
+# data were obtained.
+#
+data_9004009
+loop_
+_publ_author_name
+'Gatta, G. D.'
+'Nestola, F.'
+'Ballaran, T. B.'
+_publ_section_title
+;
+ Elastic behavior, phase transition, and pressure induced
+ structural evolution of analcime
+ Sample: P = .0001 GPa in air
+;
+_journal_name_full               'American Mineralogist'
+_journal_page_first              568
+_journal_page_last               578
+_journal_paper_doi               10.2138/am.2006.1994
+_journal_volume                  91
+_journal_year                    2006
+_chemical_compound_source        'Su Marralzu, Sardinia, Italy'
+_chemical_formula_sum            'Al1.806 H1.8 Na1.71 O14 Si4.194'
+_chemical_name_mineral           Analcime
+_space_group_IT_number           230
+_symmetry_space_group_name_Hall  '-I 4bd 2c 3'
+_symmetry_space_group_name_H-M   'I a -3 d'
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_length_a                   13.7065
+_cell_length_b                   13.7065
+_cell_length_c                   13.7065
+_cell_formula_units_Z            8
+_cell_volume                     2575.015
+_database_code_amcsd             0004133
+_diffrn_ambient_pressure         100
+_exptl_crystal_density_diffrn    2.227
+_exptl_crystal_pressure_history  'P = 0.0001 GPa in air'
+_cod_original_formula_sum        'Na1.71 (Si4.194 Al1.806) O14 H1.8'
+_cod_database_code               9004009
+loop_
+_space_group_symop_operation_xyz
+x,y,z
+1/2+x,1/2+y,1/2+z
+z,1/2-x,1/2+y
+1/2+z,-x,+y
+-y,1/2+z,1/2-x
+1/2-y,+z,-x
+x,1/2-y,1/2+z
+1/2+x,-y,+z
+-z,1/2+x,1/2-y
+1/2-z,+x,-y
+y,1/2-z,1/2+x
+1/2+y,-z,+x
+-x,1/2+y,1/2-z
+1/2-x,+y,-z
+3/4+x,1/4-z,3/4-y
+1/4+x,3/4-z,1/4-y
+3/4-z,1/4+y,3/4+x
+1/4-z,3/4+y,1/4+x
+3/4+y,1/4-x,3/4-z
+1/4+y,3/4-x,1/4-z
+3/4-x,1/4+z,3/4+y
+1/4-x,3/4+z,1/4+y
+3/4+z,1/4-y,3/4-x
+1/4+z,3/4-y,1/4-x
+3/4-y,1/4+x,3/4+z
+1/4-y,3/4+x,1/4+z
+1/4+x,1/4+z,1/4+y
+3/4+x,3/4+z,3/4+y
+1/4-z,1/4-y,1/4-x
+3/4-z,3/4-y,3/4-x
+1/4+y,1/4+x,1/4+z
+3/4+y,3/4+x,3/4+z
+1/4-x,1/4-z,1/4-y
+3/4-x,3/4-z,3/4-y
+1/4+z,1/4+y,1/4+x
+3/4+z,3/4+y,3/4+x
+1/4-y,1/4-x,1/4-z
+3/4-y,3/4-x,3/4-z
+1/2+z,x,1/2-y
++z,1/2+x,-y
+1/2-y,-z,1/2+x
+-y,1/2-z,+x
+1/2+x,y,1/2-z
++x,1/2+y,-z
+1/2-z,-x,1/2+y
+-z,1/2-x,+y
+1/2+y,z,1/2-x
++y,1/2+z,-x
+1/2-x,-y,1/2+z
+-x,1/2-y,+z
+1/2-z,1/2+x,y
+-z,+x,1/2+y
+1/2+y,1/2-z,-x
++y,-z,1/2-x
+1/2-x,1/2+y,z
+-x,+y,1/2+z
+1/2+z,1/2-x,-y
++z,-x,1/2-y
+1/2-y,1/2+z,x
+-y,+z,1/2+x
+1/2+x,1/2-y,-z
++x,-y,1/2-z
+3/4-x,3/4+z,1/4-y
+1/4-x,1/4+z,3/4-y
+3/4+z,3/4-y,1/4+x
+1/4+z,1/4-y,3/4+x
+3/4-y,3/4+x,1/4-z
+1/4-y,1/4+x,3/4-z
+3/4+x,3/4-z,1/4+y
+1/4+x,1/4-z,3/4+y
+3/4-z,3/4+y,1/4-x
+1/4-z,1/4+y,3/4-x
+3/4+y,3/4-x,1/4+z
+1/4+y,1/4-x,3/4+z
+1/4-x,3/4-z,3/4+y
+3/4-x,1/4-z,1/4+y
+1/4+z,3/4+y,3/4-x
+3/4+z,1/4+y,1/4-x
+1/4-y,3/4-x,3/4+z
+3/4-y,1/4-x,1/4+z
+1/4+x,3/4+z,3/4-y
+3/4+x,1/4+z,1/4-y
+1/4-z,3/4-y,3/4+x
+3/4-z,1/4-y,1/4+x
+1/4+y,3/4+x,3/4-z
+3/4+y,1/4+x,1/4-z
+-z,-x,-y
+1/2-z,1/2-x,1/2-y
+y,z,x
+1/2+y,1/2+z,1/2+x
+-x,-y,-z
+1/2-x,1/2-y,1/2-z
+z,x,y
+1/2+z,1/2+x,1/2+y
+-y,-z,-x
+1/2-y,1/2-z,1/2-x
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+_atom_site_type_symbol
+_atom_site_attached_hydrogens
+Na 0.12500 0.00000 0.25000 0.57000 0.03600 Na 0
+Si -0.12500 0.16224 -0.08776 0.69900 0.01190 Si 0
+Al -0.12500 0.16224 -0.08776 0.30100 0.01190 Al 0
+O -0.11600 0.14526 0.03049 1.00000 0.03320 O 0
+Wat 0.12500 0.12500 0.12500 1.00000 0.09200 O 2
+loop_
+_cod_changelog_entry_id
+_cod_changelog_entry_author
+_cod_changelog_entry_date
+_cod_changelog_entry_text
+1
+;cod-tools version 3.8.0
+Id: cif_guess_AMCSD_atom_types 9581 2023-05-17 12:35:41Z saulius
+;
+2023-05-23T09:13:41+03:00
+;Derived atom types and hydrogen counts
+from atom names that follow the AMCSD naming convention
+(Wat == water, O-H == hydroxyl).
+;
+loop_
+_cod_related_entry_id
+_cod_related_entry_database
+_cod_related_entry_code
+1 AMCSD 0004133

@@ -1,0 +1,137 @@
+#------------------------------------------------------------------------------
+#$Date: 2023-05-18 15:51:33 +0300 (Thu, 18 May 2023) $
+#$Revision: 283866 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/9/00/18/9001863.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/. The original data for this entry
+# were provided the American Mineralogist Crystal Structure Database,
+# http://rruff.geo.arizona.edu/AMS/amcsd.php
+#
+# The file may be used within the scientific community so long as
+# proper attribution is given to the journal article from which the
+# data were obtained.
+#
+data_9001863
+loop_
+_publ_author_name
+'Cruciani, G.'
+'Artioli, G.'
+'Gualtieri, A.'
+'Stahl, K.'
+'Hanson, J. C.'
+_publ_section_title
+;
+ Dehydration dynamics of stilbite using synchrotron X-ray powder diffraction
+ Sample: at T = 315 K
+;
+_journal_name_full               'American Mineralogist'
+_journal_page_first              729
+_journal_page_last               739
+_journal_volume                  82
+_journal_year                    1997
+_chemical_formula_sum            'Al2.16 Ca0.99 H9.26 Na0.44 O25.08 Si6.84'
+_chemical_name_mineral           Stilbite-Ca
+_space_group_crystal_system      monoclinic
+_space_group_IT_number           12
+_space_group_name_Hall           '-C 2y (x-1/2*z,y,1/2*z)'
+_space_group_name_H-M_alt        'C 1 2/m 1 (a,b,a+2*c)'
+_symmetry_space_group_name_H-M   'F 1 2/m 1'
+_cell_angle_alpha                90
+_cell_angle_beta                 90.320
+_cell_angle_gamma                90
+_cell_formula_units_Z            8
+_cell_length_a                   13.6334
+_cell_length_b                   18.2443
+_cell_length_c                   17.8449
+_cell_volume                     4438.526
+_database_code_amcsd             0001919
+_diffrn_ambient_temperature      315
+_exptl_crystal_density_diffrn    2.127
+_cod_depositor_comments
+;
+ Updating space group information.
+
+ 2018-06-13,
+ Antanas Vaitkus
+;
+_cod_original_sg_symbol_H-M      'F 1 2/m 1'
+_cod_original_formula_sum        '(Si6.84 Al2.16) Ca.99 Na.44 O25.08 H9.26'
+_cod_database_code               9001863
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 x,y,z
+2 x,1/2+y,1/2+z
+3 1/2+x,y,1/2+z
+4 1/2+x,1/2+y,z
+5 x,-y,z
+6 x,1/2-y,1/2+z
+7 1/2+x,-y,1/2+z
+8 1/2+x,1/2-y,z
+9 -x,y,-z
+10 -x,1/2+y,1/2-z
+11 1/2-x,y,1/2-z
+12 1/2-x,1/2+y,-z
+13 -x,-y,-z
+14 -x,1/2-y,1/2-z
+15 1/2-x,-y,1/2-z
+16 1/2-x,1/2-y,-z
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+_atom_site_type_symbol
+_atom_site_attached_hydrogens
+Si1 0.36170 0.30670 0.12550 0.76000 0.02300 Si 0
+Al1 0.36170 0.30670 0.12550 0.24000 0.02300 Al 0
+Si2 0.13700 0.31080 0.12550 0.76000 0.02300 Si 0
+Al2 0.13700 0.31080 0.12550 0.24000 0.02300 Al 0
+Si3 -0.05360 0.09010 0.24480 0.76000 0.02300 Si 0
+Al3 -0.05360 0.09010 0.24480 0.24000 0.02300 Al 0
+Si4 -0.13580 0.31490 0.25000 0.76000 0.02300 Si 0
+Al4 -0.13580 0.31490 0.25000 0.24000 0.02300 Al 0
+Si5 0.00000 0.24870 0.00000 0.76000 0.02300 Si 0
+Al5 0.00000 0.24870 0.00000 0.24000 0.02300 Al 0
+Ca 0.23730 0.00000 0.04330 0.99000 0.09200 Ca 0
+Na 0.47360 0.05630 0.02700 0.22000 0.09200 Na 0
+O1 0.42080 0.30460 0.04490 1.00000 0.03600 O 0
+O2 0.06080 0.30510 0.05580 1.00000 0.03600 O 0
+O3 -0.12980 0.27200 0.16960 1.00000 0.03600 O 0
+O4 -0.10710 0.11700 0.16830 1.00000 0.03600 O 0
+O5 0.11700 0.23760 0.17710 1.00000 0.03600 O 0
+O6 0.10920 0.37920 0.18080 1.00000 0.03600 O 0
+O7 0.25070 0.31810 0.09850 1.00000 0.03600 O 0
+O8 0.06360 0.11140 0.25030 1.00000 0.03600 O 0
+O9 -0.07630 0.00000 0.23940 1.00000 0.03600 O 0
+O10 -0.25000 0.34510 0.25000 1.00000 0.03600 O 0
+Wat1 0.08500 0.08900 0.06000 0.41000 0.11200 O 2
+Wat2 0.28800 0.13000 0.06000 1.00000 0.11200 O 2
+Wat3 0.18300 0.00000 0.19000 1.00000 0.11200 O 2
+Wat4 0.40400 0.00000 0.10900 1.00000 0.11200 O 2
+Wat5 0.38300 0.50000 0.07500 0.66000 0.11200 O 2
+Wat6 0.13800 0.50000 0.04600 0.87000 0.11200 O 2
+Wat8 0.22700 0.00000 -0.09400 0.73000 0.11200 O 2
+loop_
+_cod_changelog_entry_id
+_cod_changelog_entry_author
+_cod_changelog_entry_date
+_cod_changelog_entry_text
+1
+;cod-tools version 3.8.0
+Id: cif_guess_AMCSD_atom_types 9581 2023-05-17 12:35:41Z saulius
+;
+2023-05-18T11:36:49+03:00
+;Derived atom types and hydrogen counts
+from atom names that follow the AMCSD naming convention
+(Wat == water, O-H == hydroxyl).
+;
+loop_
+_cod_related_entry_id
+_cod_related_entry_database
+_cod_related_entry_code
+1 AMCSD 0001919

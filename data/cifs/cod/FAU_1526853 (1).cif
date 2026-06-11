@@ -1,0 +1,169 @@
+#------------------------------------------------------------------------------
+#$Date: 2016-02-13 21:28:24 +0200 (Sat, 13 Feb 2016) $
+#$Revision: 176429 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/52/68/1526853.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1526853
+loop_
+_publ_author_name
+'Lee, S.H.'
+'Kim, Y.'
+'Seff, K.'
+_publ_section_title
+;
+ Weak Ag(+)-Ag(+) bonding in zeolite X. Crystal structures of Ag92 Si100
+ Al92 O384 hydrated and fully dehydrated in flowing oxygen
+;
+_journal_name_full               'Microporous and Mesoporous Materials'
+_journal_page_first              49
+_journal_page_last               59
+_journal_volume                  41
+_journal_year                    2000
+_chemical_formula_sum            'Ag92 Al92 H96 O432 Si100'
+_chemical_name_systematic        'Ag92 (Al92 Si100 O384) (H2 O)48'
+_space_group_IT_number           203
+_symmetry_space_group_name_Hall  '-F 2uv 2vw 3'
+_symmetry_space_group_name_H-M   'F d -3 :2'
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_formula_units_Z            1
+_cell_length_a                   24.996
+_cell_length_b                   24.996
+_cell_length_c                   24.996
+_cell_volume                     15617.501
+_citation_journal_id_ASTM        MIMMFJ
+_cod_data_source_file            Lee_MIMMFJ_2000_268.cif
+_cod_data_source_block           H96Ag92Al92O432Si100
+_cod_original_cell_volume        15617.5
+_cod_original_formula_sum        'H96 Ag92 Al92 O432 Si100'
+_cod_database_code               1526853
+loop_
+_symmetry_equiv_pos_as_xyz
+x,y,z
+-x+1/4,-y+1/4,z
+x,-y+1/4,-z+1/4
+-x+1/4,y,-z+1/4
+z,x,y
+-z+1/4,-x+1/4,y
+z,-x+1/4,-y+1/4
+-z+1/4,x,-y+1/4
+y,z,x
+y,-z+1/4,-x+1/4
+-y+1/4,z,-x+1/4
+-y+1/4,-z+1/4,x
+-x,-y,-z
+x-1/4,y-1/4,-z
+-x,y-1/4,z-1/4
+x-1/4,-y,z-1/4
+-z,-x,-y
+z-1/4,x-1/4,-y
+-z,x-1/4,y-1/4
+z-1/4,-x,y-1/4
+-y,-z,-x
+-y,z-1/4,x-1/4
+y-1/4,-z,x-1/4
+y-1/4,z-1/4,-x
+x,y+1/2,z+1/2
+-x+1/4,-y+3/4,z+1/2
+x,-y+3/4,-z+3/4
+-x+1/4,y+1/2,-z+3/4
+z,x+1/2,y+1/2
+-z+1/4,-x+3/4,y+1/2
+z,-x+3/4,-y+3/4
+-z+1/4,x+1/2,-y+3/4
+y,z+1/2,x+1/2
+y,-z+3/4,-x+3/4
+-y+1/4,z+1/2,-x+3/4
+-y+1/4,-z+3/4,x+1/2
+-x,-y+1/2,-z+1/2
+x-1/4,y+1/4,-z+1/2
+-x,y+1/4,z+1/4
+x-1/4,-y+1/2,z+1/4
+-z,-x+1/2,-y+1/2
+z-1/4,x+1/4,-y+1/2
+-z,x+1/4,y+1/4
+z-1/4,-x+1/2,y+1/4
+-y,-z+1/2,-x+1/2
+-y,z+1/4,x+1/4
+y-1/4,-z+1/2,x+1/4
+y-1/4,z+1/4,-x+1/2
+x+1/2,y,z+1/2
+-x+3/4,-y+1/4,z+1/2
+x+1/2,-y+1/4,-z+3/4
+-x+3/4,y,-z+3/4
+z+1/2,x,y+1/2
+-z+3/4,-x+1/4,y+1/2
+z+1/2,-x+1/4,-y+3/4
+-z+3/4,x,-y+3/4
+y+1/2,z,x+1/2
+y+1/2,-z+1/4,-x+3/4
+-y+3/4,z,-x+3/4
+-y+3/4,-z+1/4,x+1/2
+-x+1/2,-y,-z+1/2
+x+1/4,y-1/4,-z+1/2
+-x+1/2,y-1/4,z+1/4
+x+1/4,-y,z+1/4
+-z+1/2,-x,-y+1/2
+z+1/4,x-1/4,-y+1/2
+-z+1/2,x-1/4,y+1/4
+z+1/4,-x,y+1/4
+-y+1/2,-z,-x+1/2
+-y+1/2,z-1/4,x+1/4
+y+1/4,-z,x+1/4
+y+1/4,z-1/4,-x+1/2
+x+1/2,y+1/2,z
+-x+3/4,-y+3/4,z
+x+1/2,-y+3/4,-z+1/4
+-x+3/4,y+1/2,-z+1/4
+z+1/2,x+1/2,y
+-z+3/4,-x+3/4,y
+z+1/2,-x+3/4,-y+1/4
+-z+3/4,x+1/2,-y+1/4
+y+1/2,z+1/2,x
+y+1/2,-z+3/4,-x+1/4
+-y+3/4,z+1/2,-x+1/4
+-y+3/4,-z+3/4,x
+-x+1/2,-y+1/2,-z
+x+1/4,y+1/4,-z
+-x+1/2,y+1/4,z-1/4
+x+1/4,-y+1/2,z-1/4
+-z+1/2,-x+1/2,-y
+z+1/4,x+1/4,-y
+-z+1/2,x+1/4,y-1/4
+z+1/4,-x+1/2,y-1/4
+-y+1/2,-z+1/2,-x
+-y+1/2,z+1/4,x-1/4
+y+1/4,-z+1/2,x-1/4
+y+1/4,z+1/4,-x
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+Ag7 Ag+1 0.1801 0.3639 0.4337 0.0625 0.0
+O4 O-2 -0.0726 0.0777 0.1742 1 0.0
+Ag3 Ag+1 0.2406 0.2406 0.2406 1 0.0
+Si2 Si+4 -0.0534 0.0361 0.1241 0.0417 0.0
+O5 O-2 0.1587 0.1587 0.1587 0.5 0.0
+O3 O-2 -0.0321 0.07 0.0687 1 0.0
+Ag6 Ag+1 0.2463 0.1723 0.4315 0.0937 0.0
+Al1 Al+3 -0.0534 0.0361 0.1241 0.9583 0.0
+O2 O-2 -0.0024 -0.0027 0.1451 1 0.0
+O6 O-2 0.2947 0.2947 0.2947 1 0.0
+O1 O-2 0.8929 -0.0063 0.1058 1 0.0
+Ag2 Ag+1 0.0703 0.0703 0.0703 0.5 0.0
+Si1 Si+4 -0.0533 0.1241 0.0358 1 0.0
+Ag5 Ag+1 0.348 0.1916 0.4503 0.0625 0.0
+Ag4 Ag+1 0.2767 0.1952 0.408 0.0729 0.0
+Ag1 Ag+1 0 0 0 1 0.0

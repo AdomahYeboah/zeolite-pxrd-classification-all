@@ -1,0 +1,95 @@
+#------------------------------------------------------------------------------
+#$Date: 2016-12-23 13:21:02 +0200 (Fri, 23 Dec 2016) $
+#$Revision: 189360 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/54/48/1544855.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1544855
+loop_
+_publ_author_name
+'Khobaer, T.M.'
+'Kuribayashi, T.'
+'Komatsu, K.'
+'Kudoh, Y.'
+_publ_section_title
+;
+ The partially dehydrated structure of natural heulandite: An in situ high
+ temperature single crystal X-ray diffraction study Sample: 200 C
+;
+_journal_name_full
+'Journal of Mineralogical and Petrological Sciences'
+_journal_page_first              61
+_journal_page_last               76
+_journal_volume                  103
+_journal_year                    2008
+_chemical_formula_sum
+'Al9.21 Ca3.64 H50.4 K0.4 Na1.14 O97.2 Si26.88 Sr0.21'
+_chemical_name_common
+(Na1.14K0.40Ca3.64Sr0.21)(Al9.21Si26.88)O72*25.2H2O
+_chemical_name_mineral           'natural heulandite at 200 C'
+_space_group_IT_number           12
+_space_group_name_H-M_alt        'C 1 2/m 1'
+_symmetry_space_group_name_Hall  '-C 2y'
+_symmetry_space_group_name_H-M   'C 1 2/m 1'
+_cell_angle_alpha                90
+_cell_angle_beta                 116.70(2)
+_cell_angle_gamma                90
+_cell_formula_units_Z            4
+_cell_length_a                   17.716(6)
+_cell_length_b                   17.584(4)
+_cell_length_c                   7.452(3)
+_cell_volume                     2073.9(12)
+_cod_data_source_file            heulandite_200C.cif
+_cod_data_source_block           heulandite_200C
+_cod_original_formula_sum
+'Na1.14 K0.40 Ca3.64 Sr0.21 Al9.21 Si26.88 O97.2 H50.4'
+_cod_database_code               1544855
+loop_
+_space_group_symop_operation_xyz
+'x, y, z'
+'-x, -y, -z'
+'-x, y, -z'
+'x, -y, z'
+'x+1/2, y+1/2, z'
+'-x+1/2, -y+1/2, -z'
+'-x+1/2, y+1/2, -z'
+'x+1/2, -y+1/2, z'
+loop_
+_atom_site_label
+_atom_site_occupancy
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_adp_type
+_atom_site_U_iso_or_equiv
+_atom_site_type_symbol
+T1 0.7450 0.18020(10) 0.16450(10) 0.0931(3) Uiso 0.022100 Si
+T2 0.7450 0.20440(10) 0.40960(10) 0.4938(3) Uiso 0.022800 Si
+T3 0.7450 0.21460(10) 0.18770(10) 0.7279(3) Uiso 0.023000 Si
+T4 0.7450 0.06570(10) 0.28950(10) 0.4146(3) Uiso 0.023100 Si
+T5 0.7450 0.000000 0.2040(2) 0.000000 Uiso 0.022400 Si
+O1 1.0 0.1820(5) 0.500000 0.4399(12) Uiso 0.046200 O
+O2 1.0 0.2437(4) 0.1170(4) 0.63120(10) Uiso 0.056100 O
+O3 1.0 0.1899(3) 0.1439(3) 0.8873(8) Uiso 0.039600 O
+O4 1.0 0.2402(3) 0.1033(3) 0.2622(8) Uiso 0.042400 O
+O5 1.0 0.000000 0.3124(6) 0.500000 Uiso 0.061000 O
+O6 1.0 0.0820(3) 0.1494(3) 0.0492(8) Uiso 0.037300 O
+O7 1.0 0.1347(4) 0.2291(4) 0.5557(10) Uiso 0.065800 O
+O8 1.0 0.0146(3) 0.2588(4) 0.1888(8) Uiso 0.055000 O
+O9 1.0 0.2080(3) 0.2524(3) 0.1594(8) Uiso 0.037000 O
+O10 1.0 0.1096(3) 0.3701(4) 0.4041(9) Uiso 0.051400 O
+Ca1 0.3800 0.1954(5) 0.000000 0.7561(13) Uiso 0.056900 Ca
+Ca2 0.4000 0.0308(4) 0.500000 0.2523(11) Uiso 0.055900 Ca
+Ca3 0.1000 0.1082(11) 0.000000 0.1184(35) Uiso 0.029000 Ca
+K 0.2000 0.688(3) 0.000000 -0.061(6) Uiso 0.166000 K
+W1 0.6400 0.2466(11) 0.500000 0.060(3) Uiso 0.069000 O
+W2 0.4400 0.0821(18) 0.000000 -0.152(5) Uiso 0.098000 O
+W3 0.41 -0.090(2) 0.586(3) 0.054(6) Uiso 0.174000 O
+W3' 0.37 -0.032(2) 0.578(3) 0.021(5) Uiso 0.138000 O
+W4 1.0 0.000000 0.500000 0.500000 Uiso 0.136000 O

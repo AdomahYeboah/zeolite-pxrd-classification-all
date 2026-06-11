@@ -1,0 +1,107 @@
+#------------------------------------------------------------------------------
+#$Date: 2016-02-14 06:40:26 +0200 (Sun, 14 Feb 2016) $
+#$Revision: 176432 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/2/10/20/2102099.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/. The original data for this entry
+# were provided by IUCr Journals, http://journals.iucr.org/.
+#
+# The file may be used within the scientific community so long as
+# proper attribution is given to the journal article from which the
+# data were obtained.
+#
+data_2102099
+loop_
+_publ_author_name
+'Gualtieri, A. F.'
+_publ_section_title
+;
+ Study of NH~4~^+^ in the zeolite phillipsite by combined synchrotron
+ powder diffraction and IR spectroscopy
+;
+_journal_issue                   4
+_journal_name_full               'Acta Crystallographica Section B'
+_journal_page_first              584
+_journal_page_last               593
+_journal_paper_doi               10.1107/S0108768100002032
+_journal_volume                  56
+_journal_year                    2000
+_chemical_formula_moiety
+'Al1.5 H4.76 N1.19 Na0.13 Si2.50 O8,2.32(H2 O)'
+_chemical_formula_sum            'Al1.5 H9.4 N1.19 Na0.13 O10.32 Si2.5'
+_space_group_IT_number           11
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_Hall  '-P 2yb'
+_symmetry_space_group_name_H-M   'P 1 21/m 1'
+_audit_creation_method           'from EXP file using GSAS2CIF'
+_cell_angle_alpha                90.0
+_cell_angle_beta                 125.123(5)
+_cell_angle_gamma                90.0
+_cell_formula_units_Z            5
+_cell_length_a                   10.0507(5)
+_cell_length_b                   14.2016(8)
+_cell_length_c                   8.7281(8)
+_cell_volume                     1018.97(14)
+_computing_structure_refinement  GSAS
+_diffrn_radiation_type           'x-ray synchrotron'
+_diffrn_radiation_wavelength     1.00473
+_refine_ls_goodness_of_fit_all   6.14
+_refine_ls_number_parameters     28
+_refine_ls_number_restraints     38
+_cod_data_source_file            na0099.cif
+_cod_data_source_block           1
+_cod_original_sg_symbol_Hall     '-P 2y1'
+_cod_original_sg_symbol_H-M      'P 21/m'
+_cod_original_formula_sum        'Al1.5 H9.4 N1.19 Na0.13 O10.32 Si2.50'
+_cod_database_code               2102099
+loop_
+_symmetry_equiv_pos_as_xyz
++x,+y,+z
+-x,+y+1/2,-z
+-x,-y,-z
++x,-y+1/2,+z
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_thermal_displace_type
+_atom_site_occupancy
+Si1 .7449(2) .0244(4) .2906(2) .042(8) Uiso 1.0
+Si2 .4213(3) .1383(5) .0063(4) .035(8) Uiso 1.0
+Si3 .0555(3) .0055(4) .2814(3) .027(7) Uiso 1.0
+Si4 .1249(3) .1335(6) .0479(4) .031(9) Uiso 1.0
+O1 .1390(4) .0872(3) .2256(3) .039(8) Uiso 1.0
+O2 .6503(5) .5724(4) .1807(2) .020(8) Uiso 1.0
+O3 .6106(3) .1059(4) .1684(3) .051(9) Uiso 1.0
+O4 .0155(3) .91100(10) .1607(2) .077(9) Uiso 1.0
+O5 .8952(4) .0517(3) .2667(3) .037(9) Uiso 1.0
+O6 .3222(3) .3749(6) .1146(5) .039(8) Uiso 1.0
+O7 .7964(3) .4688(4) .5090(3) .037(8) Uiso 1.0
+O8 .5710(2) .75 .0610(2) .09(8) Uiso 1.0
+O9 .0755(3) .25 .0269(2) .051(8) Uiso 1.0
+O(W1) .7637(3) .75 .4462(4) .040(10) Uiso 1.0
+O(W2) .9499(2) .25 .5546(3) .080(10) Uiso 1.0
+O(W3) .3760(10) .8050(10) .154(2) .060(10) Uiso .90(5)
+O(W4) .4640(10) .25 .501(2) .080(10) Uiso .11(2)
+O(W5) .5 .5 .5 .09(2) Uiso .73(4)
+Na(II') .6763(3) .1923(2) .455(4) .030(10) Uiso .13(4)
+N(I) .8753(3) .25 .1716(3) .080(10) Uiso 1.0
+H(I1) .853(3) .25 .258(2) .05(2) Uiso 1.0
+H(I2) .984(8) .25 .230(3) .05(2) Uiso 1.0
+H(I3) .8320(10) .3020(10) .099(4) .05(2) Uiso 1.0
+N(II) .4068(3) .6891(2) .488(4) .037(7) Uiso .69(3)
+H(II1) .3210(10) .7230(10) .463(2) .05(2) Uiso .69(3)
+H(II2) .425(2) .642(8) .567(2) .05(2) Uiso .69(3)
+H(II3) .4950(10) .7270(10) .542(2) .05(2) Uiso .69(3)
+H(II4) .386(2) .6650(10) .381(2) .05(2) Uiso .69(3)
+loop_
+_atom_type_symbol
+Si
+O
+Na
+N
+H

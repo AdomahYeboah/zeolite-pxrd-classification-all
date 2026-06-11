@@ -1,0 +1,87 @@
+#------------------------------------------------------------------------------
+#$Date: 2016-02-13 21:28:24 +0200 (Sat, 13 Feb 2016) $
+#$Revision: 176429 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/4/12/40/4124090.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_4124090
+loop_
+_publ_author_name
+'Lee Yongjae'
+'Kim Sun Jin'
+'Celestian, A.J.'
+'Bull, I.'
+'Parise, J.B.'
+'Kao Chichang'
+'Vogt, T.'
+_publ_section_title
+;
+ Dehydration-induced water disordering in a synthetic potassium
+ gallosilicate natrolite
+;
+_journal_name_full               'Journal of the American Chemical Society'
+_journal_page_first              13744
+_journal_page_last               13748
+_journal_volume                  129
+_journal_year                    2007
+_chemical_formula_sum            'Ga8.2 H23.2 K8 O51.6 Si11.8'
+_chemical_name_systematic        'K8 Ga8.2 Si11.8 O40 (H2 O)11.6'
+_space_group_IT_number           24
+_symmetry_space_group_name_Hall  'I 2b 2c'
+_symmetry_space_group_name_H-M   'I 21 21 21'
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_formula_units_Z            1
+_cell_length_a                   13.7587
+_cell_length_b                   13.655
+_cell_length_c                   6.5728
+_cell_volume                     1234.865
+_citation_journal_id_ASTM        JACSAT
+_cod_data_source_file            LeeYongjae_JACSAT_2007_1457.cif
+_cod_data_source_block           H23.2Ga8.2K8O51.6Si11.8
+_cod_original_formula_sum        'H23.2 Ga8.2 K8 O51.6 Si11.8'
+_cod_database_code               4124090
+loop_
+_symmetry_equiv_pos_as_xyz
+x,y,z
+-x,-y+1/2,z
+x,-y,-z+1/2
+-x,y+1/2,-z+1/2
+x+1/2,y+1/2,z+1/2
+-x+1/2,-y+1,z+1/2
+x+1/2,-y+1/2,-z+1
+-x+1/2,y+1,-z+1
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+Ga1 Ga+3 0 0.25 0.1207 0.41 0.0
+K4 K+1 -0.072 0 0.25 0.24 0.0
+O9 O-2 0.217 0.402 -0.088 0.46 0.0
+K1 K+1 0.25 0.2 0 0.65 0.0
+Ga2 Ga+3 0.9629 0.3875 0.7467 0.41 0.0
+O2 O-2 0.25 0.684 0 1 0.0
+O1 O-2 0.412 0 0.25 1 0.0
+O7 O-2 0.25 -0.034 0 1 0.0
+O3 O-2 0.55 0.379 0.574 1 0.0
+O5 O-2 0.01 0.354 0.978 1 0.0
+Si1 Si+4 0 0.25 0.1207 0.59 0.0
+Ga3 Ga+3 0.129 0.2853 0.5008 0.41 0.0
+Si3 Si+4 0.129 0.2853 0.5008 0.59 0.0
+Si2 Si+4 0.9629 0.3875 0.7467 0.59 0.0
+O4 O-2 0.124 0.196 0.681 1 0.0
+O8 O-2 0.219 0.504 0.613 0.49 0.0
+O6 O-2 0.103 0.242 0.264 1 0.0
+K3 K+1 0.041 0 0.25 0.76 0.0
+K2 K+1 0.25 0.271 0 0.35 0.0
