@@ -101,10 +101,10 @@ def build_multiscale_cnn(n_cls, input_len=N_GRID):
     return m
 
 
-def build_multiscale_metric_acnn(n_classes, input_len=N_GRID):
+def build_multiscale_metric_acnn(n_classes, input_len=N_GRID, use_low_angle_mask=False):
     reg = regularizers.l2(L2_REG)
     inp = layers.Input(shape=(input_len, 1))
-    x = LowAngleMasking(mask_prob=0.7, name="low_angle_mask")(inp)
+    x = LowAngleMasking(mask_prob=0.7, name="low_angle_mask")(inp) if use_low_angle_mask else inp
     x = layers.Conv1D(32, 7, padding="same", kernel_regularizer=reg, name="stem_conv")(x)
     x = layers.LayerNormalization(name="stem_ln")(x)
     x = layers.Activation("relu", name="stem_relu")(x)
