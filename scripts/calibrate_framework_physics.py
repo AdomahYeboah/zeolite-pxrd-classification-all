@@ -569,6 +569,13 @@ def main():
     else:
         print("\n(Stages 2–3 require experimental patterns; skipping)")
 
+    # ── Derive parameters from data ───────────────────────────────────────
+    print("\n" + "=" * 70)
+    print("  DERIVED PARAMETERS (computed from patterns)")
+    print("=" * 70)
+    derived = derive_parameters(all_paths)
+    print(json.dumps(derived, indent=2))
+
     print_parameter_reference()
 
 
