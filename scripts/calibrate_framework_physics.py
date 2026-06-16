@@ -526,11 +526,11 @@ def main():
     ap = argparse.ArgumentParser(
         description="Reproduce the FRAMEWORK_PHYSICS calibration analysis")
     ap.add_argument("--cif-dir", default="data/cifs",
-                    help="CIF directory (default: data/cifs)")
+                    help="CIF directory (default: data/cifs — expects cod/ and iza/ subdirs)")
     ap.add_argument("--sim-xy-dir", default="data/simulated",
                     help="Simulated .xy output (default: data/simulated)")
-    ap.add_argument("--exp-xy-dir", default=None,
-                    help="Experimental .xy dir (proprietary; private repo)")
+    ap.add_argument("--exp-xy-dir", default="data/experimental",
+                    help="Experimental .xy dir (default: data/experimental; proprietary)")
     ap.add_argument("--out-dir", default="results/calibration",
                     help="Output dir for plots (default: results/calibration)")
     args = ap.parse_args()
