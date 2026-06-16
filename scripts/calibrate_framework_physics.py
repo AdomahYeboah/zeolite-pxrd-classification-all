@@ -407,6 +407,108 @@ def stage3(paths):
 # ══════════════════════════════════════════════════════════════════════════════
 
 
+def derive_parameters(paths):
+    """
+    Compute the numeric parameters that populate FRAMEWORK_PHYSICS.
+    Returns a dict matching the structure in src/zeolite_pxrd/_config.py.
+    Parameters that require expert judgement (apply_prob, eta ranges,
+    orientation r) are left as None.
+    """
+    grouped = {fw: [] for fw in TARGET_FRAMEWORKS}
+    for p in paths:
+        fw = label_from_path(p)
+        if fw in grouped:
+            grouped[fw].append(p)
+
+    result = {}
+    for fw in TARGET_FRAMEWORKS:
+        fw_paths = grouped[fw]
+        exp_paths = [p for p in fw_paths if not is_simulated(p)]
+        sim_paths = [p for p in fw_paths if is_simulated(p)]
+
+        params = {
+            "broadening": None, "orientation": None,
+            "amorphous": None, "amorphous2": None,
+            "low_suppress": None, "hi_amplify": None,
+            "low_angle_hump": None,
+            "mfi_triplet_boost": None, "fer_diagnostic_boost": None,
+        }
+
+        # ── Broadening: FWHM ranges from experimental ──
+        exp_fwhms = []
+        for p in exp_paths:
+            fwhms, _ = measure_fwhm(load_xy(p))
+            exp_fwhms.extend(fwhms)
+        if exp_fwhms:
+            params["broadening"] = {
+                "fwhm_min": round(float(np.min(exp_fwhms)), 2),
+                "fwhm_max": round(float(np.max(exp_fwhms)), 2),
+                "eta_min": 0.0,
+                "eta_max": 1.0,
+            }
+
+        # ── Low-angle dead zone (MFI) ──
+        if fw == "MFI" and exp_paths:
+            y = load_xy(exp_paths[0])
+            lo_vals = y[TTH_GRID < 15]
+            lo_max = lo_vals.max() if lo_vals.any() else 0
+            if lo_max < 0.15:
+                params["low_suppress"] = {
+                    "suppress_start_deg": 5.0,
+                    "suppress_end_deg": 16.0,
+                }
+
+        # ── Background-derived amorphous hump parameters ──
+        bg_peaks = []
+        for p in exp_paths:
+            y = load_xy(p)
+            bl = minimum_filter1d(y, size=40)
+            bg_idx = int(np.argmax(bl))
+            if bl.max() > 0.15:
+                bg_peaks.append(TTH_GRID[bg_idx])
+
+        if bg_peaks:
+            params["amorphous"] = {
+                "center_mean": round(float(np.mean(bg_peaks)), 1),
+                "center_std": round(float(np.std(bg_peaks)), 1),
+            }
+
+        # ── Diagnostic boost positions from simulated patterns ──
+        if fw == "MFI" and sim_paths:
+            y = load_xy(sim_paths[0])
+            pk, _ = find_peaks(y, height=0.1, distance=2)
+            top = sorted(pk, key=lambda i: -y[i])[:5]
+            params["mfi_triplet_boost"] = {
+                "centers": [round(float(TTH_GRID[i]), 1) for i in sorted(top)],
+            }
+
+        if fw == "FER" and sim_paths:
+            y = load_xy(sim_paths[0])
+            pk, _ = find_peaks(y, height=0.1, distance=2)
+            top = sorted(pk, key=lambda i: -y[i])[:3]
+            params["fer_diagnostic_boost"] = {
+                "centers": [round(float(TTH_GRID[i]), 1) for i in sorted(top)],
+            }
+
+        # ── FER high-angle amplification ──
+        if fw == "FER":
+            for p in exp_paths:
+                y = load_xy(p)
+                lo_max = y[TTH_GRID < 15].max() if (TTH_GRID < 15).any() else 0
+                hi_max = y[TTH_GRID >= 20].max() if (TTH_GRID >= 20).any() else 0
+                if hi_max > lo_max * 1.5:
+                    hi_pk = int(np.argmax(y[TTH_GRID >= 20])) + int(np.searchsorted(TTH_GRID, 20))
+                    if hi_pk < len(TTH_GRID):
+                        params["hi_amplify"] = {
+                            "center": round(float(TTH_GRID[hi_pk]), 1),
+                        }
+                    break
+
+        result[fw] = params
+
+    return result
+
+
 def print_parameter_reference():
     """Print the actual FRAMEWORK_PHYSICS dict from _config.py, annotated."""
 
@@ -416,7 +518,6 @@ def print_parameter_reference():
         from src.zeolite_pxrd._config import FRAMEWORK_PHYSICS
     except ImportError:
         print("\n(Warning: could not import live config; showing hardcoded copy)")
-        # Fallback — embed the known values
         FRAMEWORK_PHYSICS = _fallback_dict()
 
     evidence = {
